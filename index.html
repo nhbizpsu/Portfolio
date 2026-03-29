@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nguyễn Quốc Vinh — Portfolio</title>
+    <meta name="description"
+        content="Portfolio cá nhân của Nguyễn Quốc Vinh – Sinh viên Quản trị Kinh doanh & Corporate Customer Relations Officer" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <link rel="icon" type="image/png" href="./assets/images/favicon.png" />
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body>
+
+    <!-- ===== MOUSE GLOW ===== -->
+    <div class="mouse-glow" id="mouse-glow"></div>
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <img src="./assets/z7668893485421_1f1f46ed5260307c721ecf77fec2b74b.jpg" alt="Logo" class="nav-avatar" />
+            <span>Quốc Vinh.</span>
+        </div>
+        <div class="nav-links" id="nav-links">
+            <a href="#home" class="active">Trang chủ</a>
+            <a href="#about">Giới thiệu</a>
+            <a href="#skills">Kỹ năng</a>
+            <a href="#experience">Kinh nghiệm</a>
+            <a href="#education">Học vấn</a>
+        </div>
+        <div style="display: flex; align-items: center; gap: 1rem;">
+            <a href="#contact" class="nav-cta">Liên hệ ngay</a>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <header class="hero" id="home">
+        <div class="container" data-reveal>
+            <div class="hero-avatar-container">
+                <img src="./assets/z7668893486653_32a4c4a8947b2ba859596b10ae0014ac.jpg" alt="Nguyễn Quốc Vinh"
+                    class="hero-profile-img" />
+            </div>
+            <div class="hero-tag">
+                <i class="fas fa-bullseye"></i> Corporate Finance & CRM
+            </div>
+            <h1>
+                Xin chào, mình là <br />
+                <span class="accent" id="typing-text"></span>
+            </h1>
+            <p class="subtitle">
+                Sinh viên <strong>Quản trị Kinh doanh</strong> — Định hướng trở thành Corporate Customer Relations
+                Officer,
+                với thế mạnh về phân tích tài chính và quản trị trải nghiệm khách hàng.
+            </p>
+            <div class="hero-btns">
+                <a href="#about" class="btn btn-solid"><i class="fas fa-id-card"></i> Xem hồ sơ</a>
+                <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Trao đổi ngay</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Về mình</span>
+                <h2 class="section-title">Hồ sơ cá nhân</h2>
+            </div>
+
+            <div class="about-layout" data-reveal>
+                <div class="about-img-wrapper">
+                    <!-- Placeholder cho hình ảnh cá nhân -->
+                    <img src="./assets/z7667502751266_4302d97c77f96d42c318af3c78e340e8.jpg"
+                        alt="Ảnh chân dung Nguyễn Quốc Vinh" />
+                </div>
+
+                <div class="about-content">
+                    <div class="grid-3"
+                        style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem;">
+                        <div class="card">
+                            <i class="fas fa-quote-left"
+                                style="color: var(--primary); font-size: 1.5rem; margin-bottom: 1rem;"></i>
+                            <p style="font-style: italic; color: var(--text-muted);">
+                                "Tôi tập trung vào việc áp dụng thế mạnh phân tích tài chính và kỹ năng giao tiếp để
+                                đóng góp
+                                vào việc nâng cao trải nghiệm khách hàng và hiệu quả kinh doanh của doanh nghiệp."
+                            </p>
+                        </div>
+                        <div class="card">
+                            <h3 style="margin-bottom: 1rem;"><i class="fas fa-info-circle"></i> Thông tin cơ bản</h3>
+                            <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                                <li><strong>Họ tên:</strong> Nguyễn Quốc Vinh</li>
+                                <li><strong>Năm sinh:</strong> 2005</li>
+                                <li><strong>Địa chỉ:</strong> 20 Phú Đông, Hòa Xuân, Đà Nẵng</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <h3 style="margin-bottom: 1rem;"><i class="fas fa-bullseye"></i> Mục tiêu</h3>
+                            <p style="font-size: 0.9rem; color: var(--text-muted);">
+                                Phát triển bền vững trong lĩnh vực Tài chính – Ngân hàng và Quản lý quan hệ khách hàng,
+                                hướng
+                                đến
+                                vị trí Corporate Customer Relations Officer chuyên nghiệp.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section" id="skills" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Năng lực</span>
+                <h2 class="section-title">Kỹ năng & Chuyên môn</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Phân tích Tài chính</h3>
+                    <p>Khả năng phân tích tài chính, nghiên cứu thị trường và đọc hiểu báo cáo định kỳ.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>Khai thác dữ liệu</h3>
+                    <p>Kỹ năng phân tích và khai thác dữ liệu (Data Mining) để hỗ trợ quá trình ra quyết định.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-terminal"></i></div>
+                    <h3>Công cụ Chuyên dụng</h3>
+                    <p>Sử dụng thành thạo Bloomberg Terminal và FactSet để cập nhật xu hướng thị trường.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-robot"></i></div>
+                    <h3>Ứng dụng AI/GenAI</h3>
+                    <p>Khai thác trí tuệ nhân tạo để tối ưu hóa công việc nghiên cứu và xử lý thông tin.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-users-cog"></i></div>
+                    <h3>Quản lý Khách hàng</h3>
+                    <p>Giao tiếp hiệu quả, tư vấn khách hàng cá nhân/doanh nghiệp và xử lý vấn đề linh hoạt.</p>
+                </div>
+                <div class="card skill-card" data-reveal>
+                    <div class="skill-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Ngoại ngữ</h3>
+                    <p>Giao tiếp đa ngôn ngữ: Tiếng Anh (TOEIC 850), Tiếng Trung (HSK 4) và Tiếng Nhật Trung cấp.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EXPERIENCE SECTION ===== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Kinh nghiệm</span>
+                <h2 class="section-title">Hành trình làm việc</h2>
+            </div>
+
+            <div class="experience-list">
+                <div class="exp-item" data-reveal>
+                    <div class="exp-date">06/2026 – 05/2027</div>
+                    <h3>Finance Intern</h3>
+                    <span class="exp-role">BIDV – SuMi TRUST (BSL) – Đà Nẵng</span>
+                    <ul>
+                        <li>Hỗ trợ chuẩn bị và tổng hợp báo cáo tài chính định kỳ.</li>
+                        <li>Phân tích xu hướng thị trường và dữ liệu ngành để hỗ trợ ra quyết định kinh doanh.</li>
+                        <li>Tham gia xây dựng và triển khai hiệu quả các chiến lược quản lý rủi ro.</li>
+                        <li>Hỗ trợ tư vấn tài chính cho danh mục khách hàng cá nhân và doanh nghiệp.</li>
+                        <li><b>Thành tích:</b> Hỗ trợ cải thiện chất lượng báo cáo tài chính và tối ưu quy trình phân
+                            tích dữ liệu.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="section" id="education" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Học vấn</span>
+                <h2 class="section-title">Học vấn & Chứng chỉ</h2>
+            </div>
+
+            <div class="grid-3" data-reveal>
+                <div class="card">
+                    <span class="exp-date">2023 - 2027</span>
+                    <h3>Đại học Duy Tân</h3>
+                    <p style="color: var(--primary); font-weight: 600; margin-bottom: 1rem;">Ngành Quản trị Kinh doanh
+                    </p>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                        <li>Đào tạo chuyên sâu về quản trị và chiến lược kinh doanh.</li>
+                        <li><strong>GPA Điểm tích lũy:</strong> 3.8 / 4.0</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-certificate" style="color: var(--primary);"></i> Chứng chỉ Chuyên môn</h3>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> MOS 365 Associate
+                        </li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> MOS Excel Expert
+                        </li>
+                        <li><i class="fas fa-check-circle" style="color: var(--accent);"></i> Sử dụng thành thạo MS
+                            Office</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-language" style="color: var(--primary);"></i> Năng lực Ngoại ngữ</h3>
+                    <ul style="font-size: 0.9rem; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-caret-right" style="color: var(--accent);"></i> <strong>Tiếng Anh:</strong>
+                            TOEIC 850 (IIG Việt Nam)</li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent);"></i> <strong>Tiếng
+                                Trung:</strong> HSK 4</li>
+                        <li><i class="fas fa-caret-right" style="color: var(--accent);"></i> <strong>Tiếng
+                                Nhật:</strong> Trình độ Trung cấp</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="section-head" data-reveal>
+                <span class="label-pill">Kết nối</span>
+                <h2 class="section-title">Thông tin liên hệ</h2>
+            </div>
+
+            <div class="grid-3" data-reveal>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-phone" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Số điện thoại</h4>
+                    <p>0708 551 006</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-envelope" style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Email</h4>
+                    <p>quocvinh0911200542@gmail.com</p>
+                </div>
+                <div class="card" style="text-align: center;">
+                    <i class="fas fa-location-dot"
+                        style="font-size: 2rem; color: var(--primary); margin-bottom: 1rem;"></i>
+                    <h4>Địa chỉ</h4>
+                    <p>20 Phú Đông, Hòa Xuân, Đà Nẵng</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 4rem;" data-reveal>
+                <a href="mailto:quocvinh0911200542@gmail.com" class="btn btn-solid">
+                    <i class="fas fa-paper-plane"></i> Gửi Email trực tiếp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">Quốc Vinh.</div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+            <p style="font-size: 0.85rem; color: var(--text-muted);">
+                &copy; 2026 Nguyễn Quốc Vinh. Crafted with Passion & Professionalism.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script>
+        // Reveal on Scroll
+        const reveals = document.querySelectorAll('[data-reveal]');
+        const revealFn = () => {
+            reveals.forEach(el => {
+                if (el.getBoundingClientRect().top < window.innerHeight * 0.9) {
+                    el.classList.add('revealed');
+                }
+            });
+        };
+        window.addEventListener('scroll', revealFn);
+        window.addEventListener('load', revealFn);
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Toggle
+        const navToggle = document.getElementById('nav-toggle');
+        const navLinksMenu = document.getElementById('nav-links');
+        navToggle.addEventListener('click', () => {
+            navLinksMenu.classList.toggle('active');
+            navToggle.querySelector('i').classList.toggle('fa-bars');
+            navToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        // Close menu on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksMenu.classList.remove('active');
+                navToggle.querySelector('i').classList.add('fa-bars');
+                navToggle.querySelector('i').classList.remove('fa-times');
+            });
+        });
+
+        // Mouse Glow & Dynamic Color Effect
+        const mouseGlow = document.getElementById('mouse-glow');
+        let mouseX = 0, mouseY = 0;
+        let glowX = 0, glowY = 0;
+
+        window.addEventListener('mousemove', (e) => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+
+            // Subtly change glow color based on mouse position
+            const hue = (e.clientX / window.innerWidth) * 20 + 350; // Range around red
+            mouseGlow.style.background = `radial-gradient(circle, hsla(${hue}, 80%, 60%, 0.15) 0%, transparent 70%)`;
+        });
+
+        // Smooth follow animation
+        const animateGlow = () => {
+            glowX += (mouseX - glowX) * 0.1;
+            glowY += (mouseY - glowY) * 0.1;
+            mouseGlow.style.left = glowX + 'px';
+            mouseGlow.style.top = glowY + 'px';
+            requestAnimationFrame(animateGlow);
+        };
+        animateGlow();
+
+        // Particles System
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+
+        const resize = () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        };
+        window.addEventListener('resize', resize);
+        resize();
+
+        class Particle {
+            constructor() {
+                this.init();
+            }
+            init() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 2 + 1;
+                this.speedX = Math.random() * 0.5 - 0.25;
+                this.speedY = Math.random() * 0.5 - 0.25;
+                this.opacity = Math.random() * 0.5 + 0.1;
+            }
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Wrap around
+                if (this.x > canvas.width) this.x = 0;
+                if (this.x < 0) this.x = canvas.width;
+                if (this.y > canvas.height) this.y = 0;
+                if (this.y < 0) this.y = canvas.height;
+
+                // Mouse interaction (slight repulsion)
+                const dx = mouseX - this.x;
+                const dy = mouseY - this.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+                if (distance < 100) {
+                    this.x -= dx * 0.01;
+                    this.y -= dy * 0.01;
+                }
+            }
+            draw() {
+                ctx.fillStyle = `rgba(230, 57, 70, ${this.opacity})`; // Red color
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        const initParticles = () => {
+            particles = [];
+            const count = (canvas.width * canvas.height) / 15000;
+            for (let i = 0; i < count; i++) {
+                particles.push(new Particle());
+            }
+        };
+        initParticles();
+
+        const animateParticles = () => {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.update();
+                p.draw();
+            });
+            requestAnimationFrame(animateParticles);
+        };
+        animateParticles();
+
+        // Typing Effect
+        new Typed('#typing-text', {
+            strings: ['Nguyễn Quốc Vinh', 'Corporate Relations', 'Finance Enthusiast'],
+            typeSpeed: 50,
+            backSpeed: 30,
+            loop: true,
+            backDelay: 2000
+        });
+
+        // 3D Tilt Effect
+        VanillaTilt.init(document.querySelectorAll(".card"), {
+            max: 10,
+            speed: 800,
+            glare: true,
+            "max-glare": 0.15,
+            perspective: 1000,
+            scale: 1.02
+        });
+
+        // Active Link on Scroll
+        const sections = document.querySelectorAll('section[id], header[id]');
+        const navLinks = document.querySelectorAll('.nav-links a');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= sectionTop - 150) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').includes(current)) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
